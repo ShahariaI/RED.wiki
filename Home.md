@@ -1,0 +1,1 @@
+Once upon a time a RED little goober said to seek out and kill every last yokai in existance.
